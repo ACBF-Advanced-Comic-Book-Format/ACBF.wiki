@@ -1,8 +1,7 @@
-# ACBF - Advanced Comic Book Format
 Welcome to Advanced Comic Book Format Wiki
 Main project page is located at https://github.com/ACBF-Advanced-Comic-Book-Format, where you can download latest file format specifications, XML schema, related tools and applications, sample comic books and view all project related files, including source code. This Wiki is dedicated to description and explanation of format specification.
 
-## ACBF Format Description
+# ACBF Format Description
 Main article: [[Specifications]]
 
 Advanced Comic Book Format (ACBF) specification is a distribution and interchange format for digital comic books. ACBF specification defines a means of representing structured and semanticaly enhanced content used in comic books. In contrast to widely used Comic Book Archive (CBR, CBZ …), content is represented in separate graphic and text layer(s) as well as comic book metadata is present.
@@ -21,13 +20,13 @@ ACBF is an extension of XML. Some inspiration regarding meta-data and semantics 
 
 ACBF does not use any kind of DRM (Digital Rights Management) and all specifications are open.
 
-## ACBF Tools and Related Applications
+# ACBF Tools and Related Applications
 This section links to pages with description of various tools and ACBF related applications.
 
 * **ACBF Viewer** - is a viewer application capable of reading ACBF and CBZ file formats. It is written in python. Main project page is at https://github.com/ACBF-Advanced-Comic-Book-Format/ACBF-Viewer
 * **ACBF Editor** - is an editor capable of creating CBZ archives with ACBF files inside. It is written in python. Main project page is at https://github.com/ACBF-Advanced-Comic-Book-Format/ACBF-Editor
 * **ACBF Viewer for Android** - is a port of ACBF Viewer to Android platform. It is written in python and using Kivy framework to handle user interface. Main project page is at https://github.com/ACBF-Advanced-Comic-Book-Format/ACBF-Viewer-for-Android
 
-## Other Information
+# Other Information
 * [[Online Libraries]] - list of online libraries where ACBF Comic Books can be found
 * [[ACBF History]] - history of ACBF development and reception
