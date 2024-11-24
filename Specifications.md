@@ -82,4 +82,4 @@ Comic book consists of .acbf file and multiple other binary files which are refe
 ## ACBF file embedded into archive
 ACBF document (.acbf) as well as all binary files which may be referenced are compressed into an archive (CBZ, CBR, CB7 ...)
 
-Readers capable of reading included .acbf file can provide their users with additional options like showing all kinds of comic book meta-data, browsing comics zoomed on frame level, showing translations etc.
+Application capable of reading included .acbf file can provide their users with additional options like showing all kinds of comic book meta-data, browsing comics zoomed on frames, showing translations etc. while comic book archive can still be read by applications not capable of reading ACBF metadata.
