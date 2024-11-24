@@ -1,4 +1,3 @@
-= ACBF Specifications =
 <blockquote>''Following describes Advanced Comic Book Format specifications. Current released version is 1.1, proposed changes for version 1.2 are highlighted.''<sup>'''''/new in 1.2/'''''</sup></blockquote>
 
 == High Level Document Structure ==
