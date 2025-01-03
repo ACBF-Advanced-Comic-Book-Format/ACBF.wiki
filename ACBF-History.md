@@ -251,3 +251,11 @@ ACBF Editor changes are: added dialog for setting styles/fonts; using patool lib
 2024 September 24th - Mizaki starts porting ACBF Editor to Python 3 and GTK 4 with code refactoring.
 
 2024 November 6th - Project is revived on [Github](https://github.com/ACBF-Advanced-Comic-Book-Format). ACBF Viewer for Android ver. 2.0 is released, it works with latest Android versions. ACBF Editor is ported to Python 3 and GTK 3.
+
+2024 December 23rd - ACBF Editor v3.0 is out. Changes are: code ported to Python 3 and GtK 3; improved Edit Styles dialog; added option to export text layer into a text file; added option to draw rounded rectangle and ellipse in frames editor
+
+2024 December 30th - ACBF Viewer for Android v2.1 is out. Changes are: added RAR/CBR support; improvement to change library folder; text-fitting algorithm improvements; improved icon and presplash screen
+
+# 2025
+
+2024 January 3rd - ACBF Viewer v3.0 is out. Changes are: added Table of Contents to library metadata; added dropdown to set number of books per page to display in library; added option to set default comics folder and custom temp directory
