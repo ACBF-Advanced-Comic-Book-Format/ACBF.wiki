@@ -283,7 +283,7 @@ Name of the publisher.
 
 _Occurence_: optional
 
-Has one optional attribute _**imprint**_, which contains publisher imprint name.
+Has one optional attribute _**imprint**_, which contains publisher imprint name. _**/new in 1.2/**_
 
 ```
     <publisher imprint="Vertigo Comics">DC</publisher>
@@ -298,6 +298,23 @@ Has one optional attribute _**value**_, which contains computer readable variant
 ```
   <publish-date value=“2010-12-01“>December 1st 2010</publish-date>
 ```
+
+## Publishing-format _**/new in 1.2/**_
+Publishing format of the comic.
+
+```
+  <publishing-format>Graphic Novel</publishing-format>
+```
+
+Following is the list of publishing formats defined by ACBF:
+
+* Annual (an extra issue that corresponds with an ongoing series, providing story material in addition to the customary 12 issues per year of a monthly series and filling holes in a publishing schedule that are usually created when a fifth release day falls in a month)
+* Collected Edition (TPB, Omnibus, Anthology ...)
+* Graphic Novel (comic book containing longer story usually with chapters)
+* One-Shot (short story not part of any series)
+* Single Issue (issue is part of a series)
+* Webcomic (comic published on the internet, such as on a website or a mobile app)
+* Other
 
 ## City
 City where this particular comic book was published.
