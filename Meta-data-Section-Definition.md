@@ -59,10 +59,10 @@ This element has 6 child elements: <first-name>, <middle-name>, <last-name>, <ni
 ## Book-title
 Contains title of the comic book. Has one optional attribute _**lang**_.
 
-_Occurence_: optional, in case book title is not provided, it can be generated from `<sequence type="document">` as title + started_in + value _**/new in 1.2/**_
+_Occurence_: optional, in case book title is not provided, it can be generated from `<sequence type="document">` as title + started_in + value (i.e. "_Cory Doctorow's Futuristic Tales of the Here and Now (2012) #3_") _**/new in 1.2/**_
 
 ```
-  <book-title>Craphound</book-title>
+  <book-title lang="sk">Craphound</book-title>
 ```
 
 ## Genre
@@ -118,9 +118,28 @@ Contains one or more child elements `<name>`
   </characters>
 ```
 
-Can have a semicolon delimitated list of values: **_/new in 1.2/_**
+## Teams **_/new in 1.2/_**
+List of teams that appear in the comic book.
+
+_Occurrence_: optional
+
+Contains one or more child elements `<name>`
 ```
-<characters>name one; name two</characters>
+  <teams>
+    <name>...</name>
+  </teams>
+```
+
+## Locations **_/new in 1.2/_**
+List of (main) locations that appear in the comic book.
+
+_Occurrence_: optional
+
+Contains one or more child elements `<name>`
+```
+  <locations>
+    <name>...</name>
+  </locations>
 ```
 
 ## Annotation
@@ -132,13 +151,13 @@ It has one optional attribute **_lang_**, which defines language in which the an
 
 It contains one mandatory child paragraph element, that can occur more than once inside this element.
 ```
-  <annotation lang=“en“>
+  <annotation lang="en">
     <p>...</p>
   </annotation>
 ```
 
 ## Keywords
-Keywords related to this comic book intended for use by search engines. It is supposed to be a comma delimited list (or semicolon delimited list **_/new in 1.2/_**).
+Keywords related to this comic book intended for use by search engines. It is supposed to be a comma delimited list.
 
 _Occurence_: optional
 
@@ -207,6 +226,7 @@ Allowed values here are:
 * other
 
 ```
+  <sequence title="Cory Doctorow's Futuristic Tales of the Here and Now" type="document" lang="en" started_in = "2012-09-14">3</sequence>
   <sequence title="Batman: The Brave and the Bold" type="document" lang="en" started_in = "2023-05-16" volume="2">3</sequence>
   <sequence title="Batman: The Winning Card" type="story" lang="en" started_in = "2023-05-16">Part 1</sequence>
   <sequence title="Stormwatch: Down with the Kings" type="story" lang="en" started_in = "2023-05-16">Part 1</sequence>
